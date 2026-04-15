@@ -1,3 +1,4 @@
+<<<<<<< HEAD
  World Cup 2026 Prediction using Machine Learning & Monte Carlo Simulation
 
  Project Overview:
@@ -59,3 +60,7 @@ Key Components of the Engine
 18. 2-Leen Almufleh
 19. 3-Mohammed Khalid
 20. 4-Mansour Alhenaki
+=======
+# world-cup-winner-prediction
+A machine learning project that analyzes historical football data to predict the FIFA World Cup champion using advanced data analysis and predictive modeling techniques.
+>>>>>>> f27c83f71574f0d79aac4c828c936949cd4b7568
